@@ -1,0 +1,37 @@
+[gd_scene load_steps=2 format=3 uid="uid://c0pause001"]
+
+[ext_resource type="Script" path="res://scripts/pause_menu.gd" id="1_pause"]
+
+[node name="PauseMenu" type="CanvasLayer"]
+script = ExtResource("1_pause")
+
+[node name="Panel" type="Panel" parent="."]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="CenterContainer" type="CenterContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="VBox" type="VBoxContainer" parent="Panel/CenterContainer"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Title" type="Label" parent="Panel/CenterContainer/VBox"]
+layout_mode = 2
+horizontal_alignment = 1
+text = "Pausiert"
+
+[node name="ResumeButton" type="Button" parent="Panel/CenterContainer/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Fortsetzen"
+
+[node name="QuitButton" type="Button" parent="Panel/CenterContainer/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Hauptmenü"
