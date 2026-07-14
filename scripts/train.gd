@@ -21,11 +21,11 @@ func _physics_process(delta: float) -> void:
 	get_node(tacho.get_path()).text = str("Speed: "+str(stext))
 
 	var input_dir := 0.0
-	if Input.is_key_pressed(KEY_DOWN):
+	if Input.is_action_pressed("brake"):
 		input_dir += 1.0
-	if Input.is_key_pressed(KEY_UP):
+	if Input.is_action_pressed("accelerate"):
 		input_dir -= 1.0
-	if Input.is_key_pressed(KEY_SPACE):
+	if Input.is_action_pressed("emergency_stop"):
 		input_dir = 0.0
 
 	if input_dir != 0.0:
